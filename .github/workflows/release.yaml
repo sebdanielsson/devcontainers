@@ -11,10 +11,10 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6.1.0
 
       - name: "Publish Templates"
-        uses: devcontainers/action@v1
+        uses: devcontainers/action@v1.4.4
         with:
           publish-templates: "true"
           base-path-to-templates: "./src"
