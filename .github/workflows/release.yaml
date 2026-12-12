@@ -1,4 +1,6 @@
 name: "Release Dev Container Templates & Generate Documentation"
+permissions: {}
+
 on:
   workflow_dispatch:
 
